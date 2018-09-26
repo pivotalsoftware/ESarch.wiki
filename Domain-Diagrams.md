@@ -1,4 +1,4 @@
-# Axon + Spring Event Sourcing Reference Example
+# Domain Diagrams
 
 Welcome to the official wiki documentation for the Axon Trader reference example. Axon Trader is an end-to-end reference architecture maintained in partnership with AxonIQ and Pivotal Software, and is intended to be a practical example that demonstrates the best practices for implementing cloud-native event-driven architectures using Spring Boot, Spring Cloud, and Axon. 
 
