@@ -24,6 +24,6 @@ Portfolio is an aggregate that contains money and stock items. Using a portfolio
 
 ![Portfolio Aggregate](https://imgur.com/bfTrQTR.png)
 
-OrderBook is an aggregate that controls the matchmaking between Buy and Sell orders. An OrderBook entity tracks the list of buy orders and sell orders executed as Transactions by a User. When new orders arrive, the OrderBook stores them and checks if there is a match between the new order and one or multiple other orders. An OrderBook is related to a Company and represents one type of stock item.
+`OrderBook` is an aggregate that controls the matchmaking between Buy and Sell orders. An `OrderBook` entity tracks the list of buy orders and sell orders executed as Transactions by a User. When new orders arrive, the `OrderBook` stores them and checks if there is a match between the new order and one or multiple other orders. An `OrderBook` is related to a `Company` and represents one type of stock item.
 
 
