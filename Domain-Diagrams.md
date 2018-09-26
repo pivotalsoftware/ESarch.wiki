@@ -10,9 +10,11 @@ The goals of this overview page:
 2. Visualize and diagram the CQRS workflows
 3. Diagram and explain the architecture and trade offs
 
-## Domain
+## Domain Aggregates
 
+The domain of the Axon Trader application is realistically complex, as demonstrated in the graph diagram below.
 
+![](https://imgur.com/9BNgJTC)
 
 ### Transaction
 
@@ -20,9 +22,13 @@ The goals of this overview page:
 
 ﻿![Transaction Aggregate](https://imgur.com/fx8yvOi.png)
 
+### Portfolio
+
 Portfolio is an aggregate that contains money and stock items. Using a portfolio, a user can start a Buy Transaction or a Sell Transaction. The portfolio also has the responsibility to reserve money for buy orders and reserve stock items for sell orders. The portfolio has a reference to the User.
 
 ![Portfolio Aggregate](https://imgur.com/bfTrQTR.png)
+
+### OrderBook
 
 `OrderBook` is an aggregate that controls the matchmaking between Buy and Sell orders. An `OrderBook` entity tracks the list of buy orders and sell orders executed as Transactions by a User. When new orders arrive, the `OrderBook` stores them and checks if there is a match between the new order and one or multiple other orders. An `OrderBook` is related to a `Company` and represents one type of stock item.
 
