@@ -1,4 +1,4 @@
-# Systems Architecture
+# Systems Architecture Diagram
 
 The Axon Trader application consists of multiple different applications and services that are used to orchestrate and discover commands, queries, and views. 
 
