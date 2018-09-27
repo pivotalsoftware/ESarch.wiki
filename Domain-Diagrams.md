@@ -24,7 +24,7 @@ The domain of the Axon Trader application is realistically complex, as demonstra
 
 ### Portfolio
 
-Portfolio is an aggregate that contains money and stock items. Using a portfolio, a user can start a Buy Transaction or a Sell Transaction. The portfolio also has the responsibility to reserve money for buy orders and reserve stock items for sell orders. The portfolio has a reference to the User.
+`Portfolio` is an aggregate that contains money and stock `Items`. Using a `Portfolio`, a `User` can start a _Buy_ `Transaction` or a _Sell_ `Transaction`. The `Portfolio` also has the responsibility to reserve money for buy `Orders` and reserve stock `Items` for sell `Orders`. The `Portfolio` has a reference to the `User`.
 
 ![Portfolio Aggregate](https://imgur.com/bfTrQTR.png)
 
